@@ -1,0 +1,6 @@
+ingredient,aliases,annex,entry,status,max_concentration_pct,allowed_only_categories,forbidden_categories,forbidden_populations,forbidden_populations_unless_categories,label_warning,label_warning_min_concentration_pct,legal_excerpt,interpretation_note,extraction_confidence,interpretation_confidence
+Chloroform,Trichloromethane,II,1389,banned,,,,,,,,"Listed in Annex II (prohibited substances).","Modeled as an absolute ban.",0.99,0.99
+Phenoxyethanol,2-Phenoxyethanol,V,29,restricted,1.0,,,,,,,"Allowed as preservative up to 1.0% (Annex V, Entry 29).","Max concentration modeled as weight percentage in final product.",0.98,0.95
+Methylisothiazolinone,MIT|2-Methyl-4-isothiazolin-3-one,V,57,restricted,0.0015,rinse_off,,,,,,"Allowed as preservative up to 0.0015% and only in rinse-off products.","Product category modeling uses a simplified taxonomy.",0.96,0.93
+Salicylic Acid,2-Hydroxybenzoic Acid,III,98,restricted,0.5,,,children_under_3,shampoo,,,"Restricted with concentration and population conditions (Annex III, Entry 98).","Simplified: children_under_3 prohibited except shampoo context.",0.94,0.88
+Formaldehyde,Methanal,V,5,restricted,0.2,,,,,Contains formaldehyde,0.05,"Restricted preservative with labeling requirements above threshold.","Simplified model for demo purposes.",0.97,0.92

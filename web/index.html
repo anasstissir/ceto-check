@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certo Rule Engine Console</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb bg-orb-one"></div>
+    <div class="bg-orb bg-orb-two"></div>
+
+    <header class="hero">
+      <p class="kicker">EU 1223/2009</p>
+      <h1>Certo Compliance Console</h1>
+      <p class="subtitle">
+        Deterministic rule engine + AI-assisted extraction pipeline.
+      </p>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>Deterministic Compliance Check</h2>
+        <form id="eval-form">
+          <label>Ingredient
+            <input id="ingredient" required placeholder="Phenoxyethanol" />
+          </label>
+          <label>Concentration (%)
+            <input id="concentration" type="number" step="0.0001" required value="0.8" />
+          </label>
+          <label>Product Category
+            <select id="category">
+              <option value="leave_on">leave_on</option>
+              <option value="rinse_off">rinse_off</option>
+              <option value="shampoo">shampoo</option>
+              <option value="nail_hardener">nail_hardener</option>
+            </select>
+          </label>
+          <label>Target Population
+            <select id="population">
+              <option value="general">general</option>
+              <option value="children_under_3">children_under_3</option>
+            </select>
+          </label>
+          <button type="submit">Run Check</button>
+        </form>
+        <pre id="eval-output" class="output">Waiting for input...</pre>
+      </section>
+
+      <section class="card">
+        <h2>AI Extraction Assistant</h2>
+        <form id="ai-form">
+          <label>Legal Excerpt
+            <textarea id="legal-text" rows="7" required placeholder="Paste annex text here..."></textarea>
+          </label>
+          <label>Ingredient Hint
+            <input id="ingredient-hint" placeholder="Optional" />
+          </label>
+          <label>Annex Hint
+            <input id="annex-hint" placeholder="III / V / II" />
+          </label>
+          <label>Entry Hint
+            <input id="entry-hint" placeholder="98" />
+          </label>
+          <button type="submit">Generate Draft Row</button>
+        </form>
+        <pre id="ai-output" class="output">AI extraction output appears here...</pre>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Demo note: AI output is draft-only and must be legally validated before publishing rules.
+      </p>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

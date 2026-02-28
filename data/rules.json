@@ -1,0 +1,159 @@
+[
+  {
+    "rule_id": "ANNEX_II_1389_CHLOROFORM",
+    "ingredient": "Chloroform",
+    "aliases": [
+      "Trichloromethane"
+    ],
+    "status": "banned",
+    "annex": "II",
+    "entry": "1389",
+    "citations": [
+      "Regulation (EC) No 1223/2009 - Annex II, Entry 1389"
+    ],
+    "legal_excerpt": "Listed in Annex II (prohibited substances).",
+    "interpretation_note": "Modeled as an absolute ban.",
+    "confidence": {
+      "extraction": 0.99,
+      "interpretation": 0.99,
+      "overall": 0.99
+    },
+    "checks": [
+      {
+        "kind": "banned_absolute",
+        "message": "Chloroform is prohibited for cosmetic use."
+      }
+    ]
+  },
+  {
+    "rule_id": "ANNEX_V_5_FORMALDEHYDE",
+    "ingredient": "Formaldehyde",
+    "aliases": [
+      "Methanal"
+    ],
+    "status": "restricted",
+    "annex": "V",
+    "entry": "5",
+    "citations": [
+      "Regulation (EC) No 1223/2009 - Annex V, Entry 5"
+    ],
+    "legal_excerpt": "Restricted preservative with labeling requirements above threshold.",
+    "interpretation_note": "Simplified model for demo purposes.",
+    "confidence": {
+      "extraction": 0.97,
+      "interpretation": 0.92,
+      "overall": 0.92
+    },
+    "checks": [
+      {
+        "kind": "max_concentration_pct",
+        "value": 0.2,
+        "message": "Concentration exceeds maximum permitted level (0.2000%)."
+      },
+      {
+        "kind": "label_warning_above_or_equal_pct",
+        "value": 0.05,
+        "message": "Label warning required at >= 0.0500%: Contains formaldehyde"
+      }
+    ]
+  },
+  {
+    "rule_id": "ANNEX_V_57_METHYLISOTHIAZOLINONE",
+    "ingredient": "Methylisothiazolinone",
+    "aliases": [
+      "MIT",
+      "2-Methyl-4-isothiazolin-3-one"
+    ],
+    "status": "restricted",
+    "annex": "V",
+    "entry": "57",
+    "citations": [
+      "Regulation (EC) No 1223/2009 - Annex V, Entry 57"
+    ],
+    "legal_excerpt": "Allowed as preservative up to 0.0015% and only in rinse-off products.",
+    "interpretation_note": "Product category modeling uses a simplified taxonomy.",
+    "confidence": {
+      "extraction": 0.96,
+      "interpretation": 0.93,
+      "overall": 0.93
+    },
+    "checks": [
+      {
+        "kind": "max_concentration_pct",
+        "value": 0.0015,
+        "message": "Concentration exceeds maximum permitted level (0.0015%)."
+      },
+      {
+        "kind": "allowed_only_for_product_categories",
+        "values": [
+          "rinse_off"
+        ],
+        "message": "Ingredient only allowed in categories: rinse_off."
+      }
+    ]
+  },
+  {
+    "rule_id": "ANNEX_V_29_PHENOXYETHANOL",
+    "ingredient": "Phenoxyethanol",
+    "aliases": [
+      "2-Phenoxyethanol"
+    ],
+    "status": "restricted",
+    "annex": "V",
+    "entry": "29",
+    "citations": [
+      "Regulation (EC) No 1223/2009 - Annex V, Entry 29"
+    ],
+    "legal_excerpt": "Allowed as preservative up to 1.0% (Annex V, Entry 29).",
+    "interpretation_note": "Max concentration modeled as weight percentage in final product.",
+    "confidence": {
+      "extraction": 0.98,
+      "interpretation": 0.95,
+      "overall": 0.95
+    },
+    "checks": [
+      {
+        "kind": "max_concentration_pct",
+        "value": 1.0,
+        "message": "Concentration exceeds maximum permitted level (1.0000%)."
+      }
+    ]
+  },
+  {
+    "rule_id": "ANNEX_III_98_SALICYLIC_ACID",
+    "ingredient": "Salicylic Acid",
+    "aliases": [
+      "2-Hydroxybenzoic Acid"
+    ],
+    "status": "restricted",
+    "annex": "III",
+    "entry": "98",
+    "citations": [
+      "Regulation (EC) No 1223/2009 - Annex III, Entry 98"
+    ],
+    "legal_excerpt": "Restricted with concentration and population conditions (Annex III, Entry 98).",
+    "interpretation_note": "Simplified: children_under_3 prohibited except shampoo context.",
+    "confidence": {
+      "extraction": 0.94,
+      "interpretation": 0.88,
+      "overall": 0.88
+    },
+    "checks": [
+      {
+        "kind": "max_concentration_pct",
+        "value": 0.5,
+        "message": "Concentration exceeds maximum permitted level (0.5000%)."
+      },
+      {
+        "kind": "forbidden_for_target_populations",
+        "values": [
+          "children_under_3"
+        ],
+        "unless_product_categories": [
+          "shampoo"
+        ],
+        "message": "Ingredient not allowed for target population(s): children_under_3 unless category is one of: shampoo."
+      }
+    ]
+  }
+]
